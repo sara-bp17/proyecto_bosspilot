@@ -3,7 +3,7 @@
  * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
  */
 package Modelo;
-import Vista.JifUsuario;
+//import Vista.JifUsuario;
 import java.sql.Date;
 import java.text.DecimalFormat;
 
