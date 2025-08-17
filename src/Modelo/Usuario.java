@@ -20,6 +20,7 @@ public class Usuario
     private String fechaRegistro;
     private int status;    
 
+    
     public Usuario() 
     {
         this.folio = "";
