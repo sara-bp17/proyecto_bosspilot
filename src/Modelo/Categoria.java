@@ -4,7 +4,7 @@
  * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
  */
 package Modelo;
-import Vista.JifCategoria;
+//import Vista.JifCategoria;
 import java.text.DecimalFormat;
 /**
  *
