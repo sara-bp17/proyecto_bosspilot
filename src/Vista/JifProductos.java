@@ -15,6 +15,11 @@ public class JifProductos extends javax.swing.JInternalFrame {
      */
     public JifProductos() {
         initComponents();
+        
+        
+        
+        
+        
     }
 
     /**
