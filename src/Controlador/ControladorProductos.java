@@ -15,6 +15,7 @@ public class ControladorProductos implements ActionListener {
     private JifProductos vista;
     private ProductosDB db = new ProductosDB();
 
+    
     public ControladorProductos (Productos producto, JifProductos vista) {
         this.producto = producto;
         this.vista = vista;
