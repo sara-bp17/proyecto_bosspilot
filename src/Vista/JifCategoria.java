@@ -178,9 +178,9 @@ public class JifCategoria extends javax.swing.JInternalFrame {
 
         jLabel6.setFont(new java.awt.Font("Segoe UI", 1, 14)); // NOI18N
         jLabel6.setForeground(new java.awt.Color(217, 0, 98));
-        jLabel6.setText("Fecha");
+        jLabel6.setText("Fecha Registro");
         getContentPane().add(jLabel6);
-        jLabel6.setBounds(330, 70, 40, 16);
+        jLabel6.setBounds(420, 50, 110, 16);
 
         btnCancelar.setBackground(new java.awt.Color(217, 0, 98));
         btnCancelar.setForeground(new java.awt.Color(243, 243, 243));
@@ -188,7 +188,7 @@ public class JifCategoria extends javax.swing.JInternalFrame {
         getContentPane().add(btnCancelar);
         btnCancelar.setBounds(260, 460, 90, 30);
         getContentPane().add(jdcFecha);
-        jdcFecha.setBounds(380, 70, 150, 22);
+        jdcFecha.setBounds(390, 70, 160, 22);
 
         pack();
     }// </editor-fold>//GEN-END:initComponents

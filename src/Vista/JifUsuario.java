@@ -61,9 +61,9 @@ public class JifUsuario extends javax.swing.JInternalFrame {
 
         jLabel6.setFont(new java.awt.Font("Segoe UI", 1, 14)); // NOI18N
         jLabel6.setForeground(new java.awt.Color(217, 0, 98));
-        jLabel6.setText("Fecha");
+        jLabel6.setText("Fecha Registro");
         getContentPane().add(jLabel6);
-        jLabel6.setBounds(440, 80, 50, 20);
+        jLabel6.setBounds(460, 50, 130, 20);
 
         jLabel4.setFont(new java.awt.Font("Segoe UI", 1, 14)); // NOI18N
         jLabel4.setForeground(new java.awt.Color(217, 0, 98));
@@ -189,7 +189,7 @@ public class JifUsuario extends javax.swing.JInternalFrame {
         getContentPane().add(cmbRol);
         cmbRol.setBounds(150, 250, 130, 30);
         getContentPane().add(jdcFecha);
-        jdcFecha.setBounds(410, 100, 150, 22);
+        jdcFecha.setBounds(450, 80, 120, 22);
 
         pack();
     }// </editor-fold>//GEN-END:initComponents

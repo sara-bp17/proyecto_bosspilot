@@ -73,9 +73,9 @@ public class JifProveedor extends javax.swing.JInternalFrame {
 
         jLabel6.setFont(new java.awt.Font("Segoe UI", 1, 14)); // NOI18N
         jLabel6.setForeground(new java.awt.Color(217, 0, 98));
-        jLabel6.setText("Fecha");
+        jLabel6.setText("Fecha Registro");
         getContentPane().add(jLabel6);
-        jLabel6.setBounds(410, 70, 50, 16);
+        jLabel6.setBounds(450, 50, 110, 16);
 
         jLabel4.setFont(new java.awt.Font("Segoe UI", 1, 14)); // NOI18N
         jLabel4.setForeground(new java.awt.Color(217, 0, 98));
@@ -201,7 +201,7 @@ public class JifProveedor extends javax.swing.JInternalFrame {
         getContentPane().add(btnCerrar);
         btnCerrar.setBounds(160, 480, 90, 30);
         getContentPane().add(jdcFecha);
-        jdcFecha.setBounds(460, 70, 120, 22);
+        jdcFecha.setBounds(440, 70, 140, 22);
 
         pack();
     }// </editor-fold>//GEN-END:initComponents

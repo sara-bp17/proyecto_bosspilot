@@ -80,7 +80,7 @@
       </Properties>
       <Constraints>
         <Constraint layoutClass="org.netbeans.modules.form.compat2.layouts.DesignAbsoluteLayout" value="org.netbeans.modules.form.compat2.layouts.DesignAbsoluteLayout$AbsoluteConstraintsDescription">
-          <AbsoluteConstraints x="430" y="50" width="120" height="16"/>
+          <AbsoluteConstraints x="430" y="50" width="130" height="16"/>
         </Constraint>
       </Constraints>
     </Component>
@@ -424,7 +424,7 @@
       </AuxValues>
       <Constraints>
         <Constraint layoutClass="org.netbeans.modules.form.compat2.layouts.DesignAbsoluteLayout" value="org.netbeans.modules.form.compat2.layouts.DesignAbsoluteLayout$AbsoluteConstraintsDescription">
-          <AbsoluteConstraints x="410" y="70" width="150" height="-1"/>
+          <AbsoluteConstraints x="430" y="80" width="140" height="-1"/>
         </Constraint>
       </Constraints>
     </Component>

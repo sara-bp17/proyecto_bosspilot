@@ -363,11 +363,11 @@
         <Property name="foreground" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
           <Color blue="62" green="0" red="d9" type="rgb"/>
         </Property>
-        <Property name="text" type="java.lang.String" value="Fecha"/>
+        <Property name="text" type="java.lang.String" value="Fecha Registro"/>
       </Properties>
       <Constraints>
         <Constraint layoutClass="org.netbeans.modules.form.compat2.layouts.DesignAbsoluteLayout" value="org.netbeans.modules.form.compat2.layouts.DesignAbsoluteLayout$AbsoluteConstraintsDescription">
-          <AbsoluteConstraints x="330" y="70" width="40" height="16"/>
+          <AbsoluteConstraints x="420" y="50" width="110" height="16"/>
         </Constraint>
       </Constraints>
     </Component>
@@ -396,7 +396,7 @@
       </AuxValues>
       <Constraints>
         <Constraint layoutClass="org.netbeans.modules.form.compat2.layouts.DesignAbsoluteLayout" value="org.netbeans.modules.form.compat2.layouts.DesignAbsoluteLayout$AbsoluteConstraintsDescription">
-          <AbsoluteConstraints x="380" y="70" width="150" height="-1"/>
+          <AbsoluteConstraints x="390" y="70" width="160" height="-1"/>
         </Constraint>
       </Constraints>
     </Component>
